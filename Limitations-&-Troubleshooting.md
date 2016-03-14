@@ -4,3 +4,20 @@ Support for symbolic links across synced folder implementations and host/guest c
 
 **File-Path 255 character limit**  
 The file path character limit on Windows. This happens quite often if you are using a node module with long name.
+
+
+## Troubleshooting
+
+1. Try to run `vagrant up`
+
+> An error occurred while downloading the remote file. The error
+> message, if any, is reproduced below. Please fix this error and try
+> again.
+
+> Couldn't open file /c:/wamp/donejs/vagrant/base
+
+This happened due to having a vagrant file without a defined box name. This happen when you running `vagrant init` with out a box name parameter.
+
+So you have to delete the Vagrantfile then
+
+`vagrant init Juke/DoneJS`
