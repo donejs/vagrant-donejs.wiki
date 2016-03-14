@@ -10,14 +10,23 @@ The file path character limit on Windows. This happens quite often if you are us
 
 1. Try to run `vagrant up`
 
-> An error occurred while downloading the remote file. The error
-> message, if any, is reproduced below. Please fix this error and try
-> again.
+ > An error occurred while downloading the remote file. The error
+ > message, if any, is reproduced below. Please fix this error and try
+ > again.
 
-> Couldn't open file /c:/wamp/donejs/vagrant/base
+ > Couldn't open file /c:/wamp/donejs/vagrant/base
 
-This happened due to having a vagrant file without a defined box name. This happen when you running `vagrant init` with out a box name parameter.
+ This happened due to having a vagrant file without a defined box name. This happen when you running `vagrant init` with out a box name parameter.
 
-So you have to delete the Vagrantfile then
+ So you have to delete the Vagrantfile then
 
-`vagrant init Juke/DoneJS`
+ `vagrant init Juke/DoneJS`
+
+2. Try to run `vagrant up`
+
+ > A VirtualBox machine with the name 'donejs' already exists.
+ > Please use another name or delete the machine with the existing
+ > name, and try again.
+
+ Open the VirutalBox program and click on the `donejs` box. Press the shortcut `Cmd+S`. Change the name of the virtual box.
+ 
